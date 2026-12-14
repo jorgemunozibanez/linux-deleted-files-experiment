@@ -1,0 +1,19 @@
+{
+  "command": [
+    "lsof",
+    "-nP",
+    "-a",
+    "-p",
+    "27135",
+    "+L1"
+  ],
+  "pid": 27135,
+  "inode": 393286,
+  "allocated_bytes": 1048576,
+  "path_exists": false,
+  "hard_links": 0,
+  "descriptor_target": "/home/jorgemunoz/os_rotation_sp31c5z5/diagnosis_2sr19ipb/held_deleted.log (deleted)",
+  "returncode": 0,
+  "stdout": "COMMAND   PID       USER   FD   TYPE DEVICE SIZE/OFF NLINK   NODE NAME\npython3 27135 jorgemunoz    3w   REG    8,2  1048576     0 393286 /home/jorgemunoz/os_rotation_sp31c5z5/diagnosis_2sr19ipb/held_deleted.log (deleted)\n",
+  "stderr": "lsof: WARNING: can't stat() tmpfs file system /run/snapd/ns\n      Output information may be incomplete.\nlsof: WARNING: can't stat() nsfs file system /run/snapd/ns/snapd-desktop-integration.mnt\n      Output information may be incomplete.\nlsof: WARNING: can't stat() nsfs file system /run/snapd/ns/firmware-updater.mnt\n      Output information may be incomplete.\n"
+}

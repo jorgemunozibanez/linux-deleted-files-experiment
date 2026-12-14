@@ -1,0 +1,42 @@
+Run directory: /home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi
+Filesystem: ext4
+delete_while_open | run 1 | baseline | exists=False | used=0.000 MiB
+delete_while_open | run 1 | created_open | exists=True | used=64.000 MiB
+delete_while_open | run 1 | deleted_open | exists=False | used=64.000 MiB
+delete_while_open | run 1 | appended_open | exists=False | used=65.000 MiB
+delete_while_open | run 1 | released_immediate | exists=False | used=0.000 MiB
+delete_while_open | run 1 | released_after_1s | exists=False | used=0.000 MiB
+delete_while_open | run 1 | released_after_3s | exists=False | used=0.000 MiB
+close_before_delete | run 1 | baseline | exists=False | used=0.000 MiB
+close_before_delete | run 1 | created_open | exists=True | used=64.000 MiB
+close_before_delete | run 1 | closed_named | exists=True | used=64.000 MiB
+close_before_delete | run 1 | released_immediate | exists=False | used=0.000 MiB
+close_before_delete | run 1 | released_after_1s | exists=False | used=0.000 MiB
+close_before_delete | run 1 | released_after_3s | exists=False | used=0.000 MiB
+delete_while_open | run 2 | baseline | exists=False | used=0.000 MiB
+delete_while_open | run 2 | created_open | exists=True | used=64.000 MiB
+delete_while_open | run 2 | deleted_open | exists=False | used=64.000 MiB
+delete_while_open | run 2 | appended_open | exists=False | used=65.000 MiB
+delete_while_open | run 2 | released_immediate | exists=False | used=0.000 MiB
+delete_while_open | run 2 | released_after_1s | exists=False | used=0.000 MiB
+delete_while_open | run 2 | released_after_3s | exists=False | used=0.000 MiB
+close_before_delete | run 2 | baseline | exists=False | used=0.000 MiB
+close_before_delete | run 2 | created_open | exists=True | used=64.000 MiB
+close_before_delete | run 2 | closed_named | exists=True | used=64.000 MiB
+close_before_delete | run 2 | released_immediate | exists=False | used=0.000 MiB
+close_before_delete | run 2 | released_after_1s | exists=False | used=0.000 MiB
+close_before_delete | run 2 | released_after_3s | exists=False | used=0.000 MiB
+delete_while_open | run 3 | baseline | exists=False | used=0.000 MiB
+delete_while_open | run 3 | created_open | exists=True | used=64.000 MiB
+delete_while_open | run 3 | deleted_open | exists=False | used=64.000 MiB
+delete_while_open | run 3 | appended_open | exists=False | used=65.000 MiB
+delete_while_open | run 3 | released_immediate | exists=False | used=0.000 MiB
+delete_while_open | run 3 | released_after_1s | exists=False | used=0.000 MiB
+delete_while_open | run 3 | released_after_3s | exists=False | used=0.000 MiB
+close_before_delete | run 3 | baseline | exists=False | used=0.000 MiB
+close_before_delete | run 3 | created_open | exists=True | used=64.000 MiB
+close_before_delete | run 3 | closed_named | exists=True | used=64.000 MiB
+close_before_delete | run 3 | released_immediate | exists=False | used=0.000 MiB
+close_before_delete | run 3 | released_after_1s | exists=False | used=0.000 MiB
+close_before_delete | run 3 | released_after_3s | exists=False | used=0.000 MiB
+Saved measurements.csv and environment.json

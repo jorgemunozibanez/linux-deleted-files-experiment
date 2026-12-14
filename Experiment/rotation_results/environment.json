@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "started_utc": "2026-11-28T15:06:59Z",
+  "kernel": "7.0.0-28-generic",
+  "python": "3.12.5 | packaged by conda-forge | (main, Aug  8 2024, 18:36:51) [GCC 12.4.0]",
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.1 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+  "filesystem": "ext4",
+  "logrotate_version": "logrotate 3.21.0\n\n    Default mail command:       /usr/bin/mail\n    Default compress command:   /bin/gzip\n    Default uncompress command: /bin/gunzip\n    Default compress extension: .gz\n    Default state file path:    /var/lib/logrotate/status\n    ACL support:                yes\n    SELinux support:            yes",
+  "logrotate_executable": "/usr/sbin/logrotate",
+  "source_sha256": "89d20b210d2dd4452836306994a5efb03bfc1f8d49207f6e1b6860f2af6321cf",
+  "record_bytes": 256,
+  "repeats": 3,
+  "initial_size_mib": 8,
+  "interval_seconds": 0.0005,
+  "output_directory": "/home/jorgemunoz/os_rotation_sp31c5z5/results/rotation_5cus6zc1",
+  "controlled_initial_records": 100,
+  "controlled_gap_records": 10,
+  "controlled_posttruncate_records": 10
+}

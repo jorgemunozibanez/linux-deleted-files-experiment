@@ -1,0 +1,16 @@
+{
+  "kernel": "7.0.0-28-generic",
+  "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "python": "3.12.5 | packaged by conda-forge | (main, Aug  8 2024, 18:36:51) [GCC 12.4.0]",
+  "filesystem": "ext4",
+  "output_directory": "/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi",
+  "size_mib": 64,
+  "appended_mib": 1,
+  "repeats": 3,
+  "process_id": 26895,
+  "source_sha256": "6522ca6e738e2223569bcf0f06e74a53444f376b5c9b767166d9bc211b284dab",
+  "os_release": "PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.1 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+  "findmnt_version": "findmnt de util-linux 2.39.3",
+  "started_utc": "2026-11-28T14:10:52Z",
+  "status": "completed"
+}

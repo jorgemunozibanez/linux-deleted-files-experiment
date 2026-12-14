@@ -1,0 +1,88 @@
+{
+  "initial_writer_state": {
+    "count": 100,
+    "pid": 27125,
+    "inode": 393277,
+    "reopens": 0,
+    "stopped": false
+  },
+  "before_rotation": {
+    "count": 100,
+    "pid": 27125,
+    "inode": 393277,
+    "reopens": 0,
+    "stopped": false
+  },
+  "controlled_gap_ids": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "after_gap_write": {
+    "count": 110,
+    "pid": 27125,
+    "inode": 393277,
+    "reopens": 0,
+    "stopped": false
+  },
+  "summary": {
+    "strategy": "controlled_copytruncate",
+    "repeat": 1,
+    "controlled_interleaving": true,
+    "initial_records": 100,
+    "generated_records": 120,
+    "archive_records": 100,
+    "active_records": 10,
+    "missing_count": 10,
+    "duplicate_count": 0,
+    "malformed_count": 0,
+    "unexpected_count": 0,
+    "original_inode": 393277,
+    "archive_inode": 393280,
+    "active_inode": 393277,
+    "writer_inode_after": 393277,
+    "writer_pid": 27125,
+    "same_pid": true,
+    "writer_alive_after_rotation": true,
+    "reopen_count": 0,
+    "rotation_ms": 31.454,
+    "after_rotation_records": 10
+  },
+  "after_rotation": {
+    "count": 110,
+    "pid": 27125,
+    "inode": 393277,
+    "reopens": 0,
+    "stopped": false
+  },
+  "final_writer_state": {
+    "count": 120,
+    "pid": 27125,
+    "inode": 393277,
+    "reopens": 0,
+    "stopped": true
+  },
+  "missing_ids": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "duplicate_ids": [],
+  "unexpected_ids": [],
+  "archive_sha256": "0ff811af845763c39cac278d5b1b4f0e0451eaaf3f367bdd136e1e676ec47faf",
+  "active_sha256": "75bef89cf74eec2f76ce6f475e6efb11770aeaebee1c68e734512161350f9ef7"
+}

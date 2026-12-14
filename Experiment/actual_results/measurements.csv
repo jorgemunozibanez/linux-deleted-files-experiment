@@ -1,0 +1,40 @@
+case,repeat,stage,elapsed_seconds,path_exists,descriptor_open,device,inode,hard_links,logical_bytes,allocated_bytes,filesystem_free_bytes,user_available_bytes,additional_used_bytes,descriptor_target
+delete_while_open,1,baseline,7.7e-05,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,1,created_open,0.668764,True,True,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin
+delete_while_open,1,deleted_open,0.66888,False,True,2050,393239,0,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin (deleted)
+delete_while_open,1,appended_open,0.679434,False,True,2050,393239,0,68157440,68157440,14237614080,11536642048,68157440,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin (deleted)
+delete_while_open,1,released_immediate,0.68212,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,1,released_after_1s,1.682386,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,1,released_after_3s,3.682654,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,1,baseline,6.7e-05,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,1,created_open,0.615324,True,True,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin
+close_before_delete,1,closed_named,0.6154,True,False,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,
+close_before_delete,1,released_immediate,0.617943,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,1,released_after_1s,1.61816,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,1,released_after_3s,3.618746,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,2,baseline,0.000156,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,2,created_open,0.496998,True,True,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin
+delete_while_open,2,deleted_open,0.497116,False,True,2050,393239,0,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin (deleted)
+delete_while_open,2,appended_open,0.507043,False,True,2050,393239,0,68157440,68157440,14237614080,11536642048,68157440,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin (deleted)
+delete_while_open,2,released_immediate,0.509248,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,2,released_after_1s,1.509376,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,2,released_after_3s,3.509629,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,2,baseline,7.2e-05,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,2,created_open,0.518359,True,True,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin
+close_before_delete,2,closed_named,0.518452,True,False,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,
+close_before_delete,2,released_immediate,0.520275,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,2,released_after_1s,1.520994,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,2,released_after_3s,3.521181,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,3,baseline,0.000172,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,3,created_open,0.489582,True,True,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin
+delete_while_open,3,deleted_open,0.489664,False,True,2050,393239,0,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin (deleted)
+delete_while_open,3,appended_open,0.501378,False,True,2050,393239,0,68157440,68157440,14237614080,11536642048,68157440,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin (deleted)
+delete_while_open,3,released_immediate,0.503432,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,3,released_after_1s,1.503643,False,False,,,,,,14305771520,11604799488,0,
+delete_while_open,3,released_after_3s,3.503789,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,3,baseline,4.5e-05,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,3,created_open,0.483369,True,True,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,/home/jorgemunoz/os_deleted_file_t4avc8wp/results/run_p9bj3fyi/sample.bin
+close_before_delete,3,closed_named,0.483468,True,False,2050,393239,1,67108864,67108864,14238662656,11537690624,67108864,
+close_before_delete,3,released_immediate,0.486138,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,3,released_after_1s,1.486315,False,False,,,,,,14305771520,11604799488,0,
+close_before_delete,3,released_after_3s,3.486625,False,False,,,,,,14305771520,11604799488,0,

@@ -1,0 +1,8 @@
+strategy,repeat,controlled_interleaving,initial_records,generated_records,archive_records,active_records,missing_count,duplicate_count,malformed_count,unexpected_count,original_inode,archive_inode,active_inode,writer_inode_after,writer_pid,same_pid,writer_alive_after_rotation,reopen_count,rotation_ms,after_rotation_records
+rename_reopen,1,False,32768,33351,33015,336,0,0,0,0,393249,393249,393252,393252,27107,True,True,1,168.307,183
+copytruncate,1,False,32768,33667,33004,245,418,0,0,0,393252,393257,393252,393252,27111,True,True,0,340.626,229
+rename_reopen,2,False,32768,33227,32983,244,0,0,0,0,393257,393257,393262,393262,27113,True,True,1,42.046,213
+copytruncate,2,False,32768,33245,32991,204,50,0,0,0,393262,393267,393262,393262,27117,True,True,0,78.439,195
+rename_reopen,3,False,32768,33694,32979,715,0,0,0,0,393267,393267,393272,393272,27119,True,True,1,345.423,226
+copytruncate,3,False,32768,33554,32998,189,367,0,0,0,393272,393277,393272,393272,27123,True,True,0,342.238,181
+controlled_copytruncate,1,True,100,120,100,10,10,0,0,0,393277,393280,393277,393277,27125,True,True,0,31.454,10

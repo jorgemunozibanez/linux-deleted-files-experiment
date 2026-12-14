@@ -1,0 +1,58 @@
+{
+  "initial_writer_state": {
+    "count": 32768,
+    "pid": 27119,
+    "inode": 393267,
+    "reopens": 0,
+    "stopped": false
+  },
+  "before_rotation": {
+    "count": 32965,
+    "pid": 27119,
+    "inode": 393267,
+    "reopens": 0,
+    "stopped": false
+  },
+  "summary": {
+    "strategy": "rename_reopen",
+    "repeat": 3,
+    "controlled_interleaving": false,
+    "initial_records": 32768,
+    "generated_records": 33694,
+    "archive_records": 32979,
+    "active_records": 715,
+    "missing_count": 0,
+    "duplicate_count": 0,
+    "malformed_count": 0,
+    "unexpected_count": 0,
+    "original_inode": 393267,
+    "archive_inode": 393267,
+    "active_inode": 393272,
+    "writer_inode_after": 393272,
+    "writer_pid": 27119,
+    "same_pid": true,
+    "writer_alive_after_rotation": true,
+    "reopen_count": 1,
+    "rotation_ms": 345.423,
+    "after_rotation_records": 226
+  },
+  "after_rotation": {
+    "count": 33468,
+    "pid": 27119,
+    "inode": 393272,
+    "reopens": 1,
+    "stopped": false
+  },
+  "final_writer_state": {
+    "count": 33694,
+    "pid": 27119,
+    "inode": 393272,
+    "reopens": 1,
+    "stopped": true
+  },
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "unexpected_ids": [],
+  "archive_sha256": "4bbd0f457827395da128c9b2fd35f8af6280e157592f5d9caa24ae553a0fc497",
+  "active_sha256": "9133056af78463e57289463ff5cfad57c60fba3c2f02b3bfae8af15844c7f18e"
+}
